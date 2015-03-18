@@ -1,7 +1,7 @@
 Welcome to the Gotowanko wiki!
 Funkcjonalności - aplikacja serwerowa
 
-* [[dodawanie przepisu]]
+* [[dodawanie przepisu|(server)-dodawanie-przepisu]]
 * modyfikacja przepisu
  * poprzez właściciela przepisu
  * poprzez inną osobę
