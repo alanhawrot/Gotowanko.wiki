@@ -1,8 +1,6 @@
 ### Adres: 
 `PUT http://localhost:8080/add_recipe`
 
-### Opis:
-
 ### Body:
 ```json
  { "name" : "jajaecznica",
@@ -14,3 +12,6 @@
              ]
 }
 ```
+
+### Opis:
+brak
