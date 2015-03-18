@@ -1,5 +1,5 @@
-## Welcome to the Gotowanko wiki!
-* ### [[Gotowanko Server]]
-* ### [[Gotowanko Android]]
-* ### [[Gotowanko Web]]
+## Welcome to the Gotowanko wiki! Check:
+### [[Gotowanko Server]]
+### [[Gotowanko Android]]
+### [[Gotowanko Web]]
 
