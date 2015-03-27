@@ -7,8 +7,8 @@ Cookie: JSESSION=...
 ###Response-Body
 ```json
 {
-    "comments": null | comments dict,
-    "recipes": null | recipes dict,
+    "comments": null | [with comments],
+    "recipes": null | [with recipes],
     "lastLogged": number,
     "id": number,
     "registrationDate": number,
