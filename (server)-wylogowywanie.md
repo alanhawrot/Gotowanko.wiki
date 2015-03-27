@@ -1,0 +1,2 @@
+###Address
+DELETE /sessions
