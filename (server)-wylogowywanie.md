@@ -1,5 +1,5 @@
 ###Address
 DELETE /sessions
 
-###Request headers
+###Request-Headers
 Cookie: JSESSION=...
