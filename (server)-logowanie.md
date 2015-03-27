@@ -3,8 +3,8 @@ DODAĆ HTTPS!
 ###Address
 POST /sessions
 
-###Headers
+###Request-Headers
 Authorization: Basic email:password
 
-###Response headers
+###Response-Headers
 Set-Cookie: session-id
