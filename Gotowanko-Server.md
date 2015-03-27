@@ -15,6 +15,8 @@
  * względem oceny
 * [[ocena konkretnego przepisu|(server)-ocena-przepisu]]
 * [[rejestracja nowego użytkownika|(server)-rejestracja]]
+* [[modyfikacja danych użytkownika|(server)-modyfikacja-użytkownika]]
+* [[usuwanie użytkownika|(server)-usuwanie-użytkownika]]
 * [[logowanie|(server)-logowanie]]
 * [[wylogowywanie|(server)-wylogowywanie]]
 
