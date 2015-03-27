@@ -17,6 +17,7 @@
 * [[rejestracja nowego użytkownika|(server)-rejestracja]]
 * [[modyfikacja danych użytkownika|(server)-modyfikacja-użytkownika]]
 * [[usuwanie użytkownika|(server)-usuwanie-użytkownika]]
+* [[pobranie danych użytkownika|(server)-pobranie-użytkownika]]
 * [[logowanie|(server)-logowanie]]
 * [[wylogowywanie|(server)-wylogowywanie]]
 
