@@ -21,8 +21,8 @@ Content-Type: application/json
        "title" : "Przygotowanie cebulki",
        "description" : "Na patelnie dodajemy 10g masła, rozpuszczamy na małym ogniu. Drobno pokrojoną cebulkę dodajemy, smażymy na złocisto.",
        "ingredients" : [ 
-         {"ingredientId" : number,
-          "ingredientUnitId" : number, 
+         {"ingredientId" : 1,
+          "ingredientUnitId" : 1, 
           "ingredientAmount": 10 } ] 
      } 
    ]
