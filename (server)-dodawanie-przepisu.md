@@ -11,7 +11,7 @@ Content-Type: multipart/mixed; boundary=edt7Tfrdusa7r3lNQc79vXuhIIMlatb7PQg7Vp
  "approximateCost" : 100,                                                OPTIONAL
  "photoUrl" : "http://localhost:8080/images/recipe/noImage.png",         OPTIONAL
  "cookingTime" : 360000,                                                 OPTIONAL
-   "recipeSteps" : [ 
+ "recipeSteps" : [ 
      { 
       "stepNumber" : 1,
       "photoUrl" : "http://localhost:8080/images/recipe/noImage.png",    OPTIONAL
