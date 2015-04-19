@@ -1,7 +1,8 @@
 ### Address: 
-`PUT http://localhost:8080/add_recipe`
+`PUT http://localhost:8080/recipes
 
-### Headers:
+### Request-Headers:
+
 Content-Type: multipart/mixed; boundary=edt7Tfrdusa7r3lNQc79vXuhIIMlatb7PQg7Vp
 ### Request-Body:
 ```json
@@ -27,3 +28,5 @@ Content-Type: multipart/mixed; boundary=edt7Tfrdusa7r3lNQc79vXuhIIMlatb7PQg7Vp
    ]
 }
 ```
+### Response-Body:
+
