@@ -16,8 +16,8 @@ Content-Type: application/json
       "stepNumber" : 1,
       "photoUrl" : "http://localhost:8080/images/recipe/noImage.png",    OPTIONAL
       "videoUrl" : "https://www.youtube.com/watch?v=caV9RdKA0ag",        OPTIONAL
-      "timerDuration" : 50,                                              OPTIONAL
-      "realizationTime" : 10,                                            OPTIONAL
+      "timerDuration" : 120000,                                          OPTIONAL
+      "realizationTime" : 60000,                                         OPTIONAL
        "title" : "Przygotowanie cebulki",
        "description" : "Na patelnie dodajemy 10g masła, rozpuszczamy na małym ogniu. Drobno pokrojoną cebulkę dodajemy, smażymy na złocisto.",
        "ingredients" : [ 
