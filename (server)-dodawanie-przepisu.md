@@ -29,4 +29,8 @@ Content-Type: application/json
 }
 ```
 ### Response-Body:
-
+ ```json
+{
+"recipeId":1
+}
+```
