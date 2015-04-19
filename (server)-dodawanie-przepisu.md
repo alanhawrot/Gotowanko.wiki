@@ -1,5 +1,5 @@
 ### Address: 
-`PUT http://localhost:8080/recipes
+PUT http://localhost:8080/recipes
 
 ### Request-Headers:
 
