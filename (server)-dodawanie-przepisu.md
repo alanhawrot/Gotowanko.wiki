@@ -1,9 +1,9 @@
 ### Address: 
-PUT http://localhost:8080/recipes
+PUT /recipes
 
 ### Request-Headers:
-
 Content-Type: multipart/mixed; boundary=edt7Tfrdusa7r3lNQc79vXuhIIMlatb7PQg7Vp
+
 ### Request-Body:
 ```json
 {"title" : "jajecznica",
