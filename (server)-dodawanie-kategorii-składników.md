@@ -7,7 +7,7 @@ Content-Type: application/json
 ###Request-Body
 ```json
 {
-    "ingredientName": "warzywa",
+    "name": "warzywa",
     "iconUrl": "/images/ingredients/category.png"
 }
 ```
