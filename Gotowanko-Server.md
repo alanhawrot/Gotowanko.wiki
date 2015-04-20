@@ -13,6 +13,13 @@
  * składników zawartych w przepisie
  * po identyfikatorze właściciela
  * względem oceny
+* [[pobieranie hierarchii składników|(server)-pobieranie-hierarchii-składników]]
+* [[dodawanie składników|(server)-dodawanie-składników]]
+* [[modyfikacja składników|(server)-modyfikacja-składników]]
+* [[usuwanie składników|(server)-usuwanie-składników]]
+* [[dodawanie kategorii składników|(server)-dodawanie-kategorii-składników]]
+* [[modyfikacja kategorii składników|(server)-modyfikacja-kategorii-składników]]
+* [[usuwanie kategorii składników|(server)-usuwanie-kategorii-składników]]
 * [[ocena konkretnego przepisu|(server)-ocena-przepisu]]
 * [[rejestracja nowego użytkownika|(server)-rejestracja]]
 * [[modyfikacja danych użytkownika|(server)-modyfikacja-użytkownika]]
