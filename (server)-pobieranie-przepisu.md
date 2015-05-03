@@ -14,7 +14,7 @@ GET /recipes/{id}
   "recipeSteps": [
     {
       "title": "Przygotowanie cebulki",
-      "description": "Na patelnie dodajemy 10g masła, rozpuszczamy na małym ogniu. Drobno pokrojoną                       cebulkę dodajemy, smażymy na złocisto.",
+      "description": "Na patelnie dodajemy 10g masła, rozpuszczamy na małym ogniu. Drobno pokrojoną cebulkę dodajemy, smażymy na złocisto.",
       "ingredients": [
         {
           "name": "warzywa",
