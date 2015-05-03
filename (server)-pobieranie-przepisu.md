@@ -3,17 +3,6 @@ GET /recipes/{id}
 
 ### Response-Body:
  ```json
-get recipe
-No search results.
- URL params   Headers (1)
-
-
-Add preset   
-Send    Save   Preview  Pre-request script   Tests   Add to collection Reset
-BodyCookiesHeaders (4)Tests
-STATUS 200 OK
-TIME 58 ms
-Pretty Raw Preview  JSON Copy
 {
 "title": "jajecznica",
 "dateAdded": 1430604000000,
