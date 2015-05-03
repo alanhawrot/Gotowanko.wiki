@@ -26,6 +26,7 @@ Content-Type: application/json
      } 
    ]
 }
+```
 
 ### Request-Body:
 ```json
