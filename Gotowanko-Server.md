@@ -1,7 +1,6 @@
 * [[dodawanie przepisu|(server)-dodawanie-przepisu]]
 * [[modyfikacja przepisu|(server)-modyfikacja-przepisu]]
- * poprzez właściciela przepisu
- * poprzez inną osobę
+* [[propozycja modyfikacji przepisu|(server)-propozycja-modyfikacji-przepisu]]
 * [[akceptacja/odrzucenie modyfikacji przepisu przez właściciela|(server)-akceptacja/odrzucenie-modyfikacji przepisu-przez-właściciela]]
 * [[usuwanie przepisu|(server)-usuwanie-przepisu]]
 * [[pobieranie całego przepisu do jego realizacji|(server)-pobieranie-przepisu]]
