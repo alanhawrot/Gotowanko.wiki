@@ -1,5 +1,5 @@
 ### Address: 
-DELETE /recipes
+DELETE /recipes/{id}
 
 ### Additional:
 * User must be an owner of the recipe
