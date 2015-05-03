@@ -7,7 +7,6 @@ Content-Type: application/json
 ### Request-Body:
 ```json
 {"title" : "jajecznica",
- "description"  : "Potrawa z jajek.",                               
  "approximateCost" : 100,                                                OPTIONAL
  "photoUrl" : "/images/recipe/noImage.png",                              OPTIONAL
  "cookingTime" : 360000,                                                 OPTIONAL
