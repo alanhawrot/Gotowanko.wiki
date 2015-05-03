@@ -11,6 +11,6 @@ Content-Type: application/json
 }
 ```
 
-#Additional info
+###Additional info
 * Owner and requester may cancel update proposition
 * If owner cancels, then requester receives appropriate message.
