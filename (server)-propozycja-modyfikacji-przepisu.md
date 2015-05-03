@@ -28,7 +28,7 @@ Content-Type: application/json
 }
 ```
 
-### Request-Body:
+### Response-Body:
 ```json
 {
 "recipeUpdatePropositionId": 1
