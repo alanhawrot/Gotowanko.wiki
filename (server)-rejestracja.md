@@ -6,6 +6,7 @@ POST /users
 ###Request-Body
 ```json
 {
+    "name":"kowalski", 
     "email": "test@test.com",
     "password": "test123"
 }
@@ -16,6 +17,7 @@ POST /users
 {
     "id": number,
     "email": "test@test.com",
+    "name":"kowalski",
     "registrationDate": number
 }
 ```
