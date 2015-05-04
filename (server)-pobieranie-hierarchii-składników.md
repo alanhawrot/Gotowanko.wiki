@@ -1,6 +1,6 @@
 ### Address
-GET /ingredients - pobiera całą hierarchie
-GET /ingredients?id=1&id=2 - pobiera hierarchie rozpoczynając od węzłów 1 i 2
+* GET /ingredients - pobiera całą hierarchie
+* GET /ingredients?id=1&id=2 - pobiera hierarchie rozpoczynając od węzłów 1 i 2
 
 ### Response-Body
 ```json
