@@ -1,5 +1,5 @@
 ### Address: 
-POST /recipes/proposition/{id}
+POST /recipes/{id}/proposition
 
 ### Request-Headers:
 Content-Type: application/json
