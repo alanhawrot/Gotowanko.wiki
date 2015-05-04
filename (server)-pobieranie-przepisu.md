@@ -11,6 +11,7 @@ GET /recipes/{id}
   "likesNumber": 0,
   "cookingTime": 360000,
   "photoUrl": "http://localhost:8080/images/recipe/noImage.png",
+  "userName": "kowalski"
   "recipeSteps": [
     {
       "title": "Przygotowanie cebulki",
