@@ -12,6 +12,7 @@ Cookie: JSESSION=...
     "lastLogged": number,
     "id": number,
     "registrationDate": number,
-    "email": "test@test.com"
+    "email": "test@test.com",
+    "name":"kowalski"
 }
 ```
