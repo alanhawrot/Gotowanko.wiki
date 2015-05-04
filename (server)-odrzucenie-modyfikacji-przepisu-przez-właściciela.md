@@ -1,5 +1,5 @@
 ###Address
-DELETE /recipes/proposition/{id}/reject
+DELETE /recipes/proposition/{id}
 
 ###Request-Headers
 Content-Type: application/json
