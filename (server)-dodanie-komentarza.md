@@ -1,8 +1,8 @@
 ###Address
-POST /recipes/1/comments
+POST /recipes/{recipeId}/comments
 
 ###Request-Headers
-Application-Json
+Content-Type: application/json
 
 ###Request-Body
 ```json
