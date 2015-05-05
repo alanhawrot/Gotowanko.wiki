@@ -22,7 +22,7 @@
 * [[usuwanie kategorii składników|(server)-usuwanie-kategorii-składników]]
 * [[polubienie przepisu|(server)-polubienie-przepisu]]
 * [[anulowanie polubienia przepisu|(server)-anulowanie-polubienia-przepisu]]
-* [[dodanie komentarza|(server)-dodanie-komentarza]]
+* [[dodawanie komentarza|(server)-dodawanie-komentarza]]
 * [[edycja komentarza|(server)-edycja-komentarza]]
 * [[usuwanie komentarza|(server)-usuwanie-komentarza]]
 * [[rejestracja nowego użytkownika|(server)-rejestracja]]
