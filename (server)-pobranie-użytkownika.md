@@ -7,12 +7,27 @@ Cookie: JSESSION=...
 ###Response-Body
 ```json
 {
-    "comments": null | [with comments],
-    "recipes": null | [with recipes],
-    "lastLogged": number,
-    "id": number,
-    "registrationDate": number,
+    "id": 1,
     "email": "test@test.com",
-    "name":"kowalski"
+    "name": "kowalski",
+    "recipes": [
+        {
+            "id": 1,
+            "title": "jajecznica",
+            "dateAdded": 1430776800000,
+            "lastEdited": 1430840510158,
+            "likesNumber": 1
+        }
+    ],
+    "comments": [
+        {
+            "id": 1,
+            "content": "komentarz",
+            "lastEdited": 1430840572431,
+            "recipeId": 1
+        }
+    ],
+    "registrationDate": 1430776800000,
+    "lastLogged": 1430840421135
 }
 ```
