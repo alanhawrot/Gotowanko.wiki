@@ -9,7 +9,7 @@ Cookie: JSESSION=...
 ###Request-Body
 ```json
 {
-    "name":"kowalski",
+    "name": "kowalski",
     "email": "test@test.com",
     "password": "test123"
 }
