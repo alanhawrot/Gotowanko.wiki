@@ -10,3 +10,10 @@ Content-Type: application/json
     "content": "komentarz"
 }
 ```
+
+###Response-Body
+```json
+{
+    "id": 1
+}
+```
