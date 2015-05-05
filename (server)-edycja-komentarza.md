@@ -10,3 +10,6 @@ Content-Type: application/json
     "content": "komentarz"
 }
 ```
+
+### Additional:
+* User must be an author of the comment
