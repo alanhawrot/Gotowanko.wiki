@@ -1,5 +1,7 @@
 ###Address
 GET /rest/recipes?query=jajecznica&page=1&size=20&sort=BY_DATE_ADDED
+
+##Additional
 query, page, size and sort are optional (they have default value)
 
 ###Response-Body
@@ -8,7 +10,7 @@ query, page, size and sort are optional (they have default value)
     "links": [
         {
             "page": "1",
-            "href": "http://localhost:8080/rest/recipes?query=test&page=1&size=20&sort=BY_DATE_ADDED"
+            "href": "http://localhost:8080/rest/recipes?query=jajecznica&page=1&size=20&sort=BY_DATE_ADDED"
         }
     ],
     "content": [
@@ -16,56 +18,16 @@ query, page, size and sort are optional (they have default value)
             "id": 1,
             "title": "jajecznica",
             "userEmail": "test@test.com",
-            "userName":"kowalski",
-            "numberOfLikes": 0,
+            "userName": "kowalski",
+            "numberOfLikes": 1,
             "photoUrl": "/images/recipe/noImage.png",
-            "dateAdded": 1430690400000,
-            "lastEdited": 1430756280248
-        },
-        {
-            "id": 2,
-            "title": "jajecznica",
-            "userEmail": "test@test.com",
-            "userName":"kowalski",
-            "numberOfLikes": 0,
-            "photoUrl": "/images/recipe/noImage.png",
-            "dateAdded": 1430690400000,
-            "lastEdited": 1430756280378
-        },
-        {
-            "id": 3,
-            "title": "jajecznica",
-            "userEmail": "test@test.com",
-            "userName":"kowalski",
-            "numberOfLikes": 0,
-            "photoUrl": "/images/recipe/noImage.png",
-            "dateAdded": 1430690400000,
-            "lastEdited": 1430756280545
-        },
-        {
-            "id": 4,
-            "title": "jajecznica",
-            "userEmail": "test@test.com",
-            "userName":"kowalski",
-            "numberOfLikes": 0,
-            "photoUrl": "/images/recipe/noImage.png",
-            "dateAdded": 1430690400000,
-            "lastEdited": 1430756281080
-        },
-        {
-            "id": 5,
-            "title": "jajecznica",
-            "userEmail": "test@test.com",
-            "userName":"kowalski",
-            "numberOfLikes": 0,
-            "photoUrl": "/images/recipe/noImage.png",
-            "dateAdded": 1430690400000,
-            "lastEdited": 1430756281264
+            "dateAdded": 1430776800000,
+            "lastEdited": 1430840510158
         }
     ],
     "pageMetadata": {
         "size": 20,
-        "totalElements": 5,
+        "totalElements": 1,
         "totalPages": 1,
         "number": 1
     }
