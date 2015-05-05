@@ -1,7 +1,7 @@
 ###Address
 GET /rest/recipes?query=jajecznica&page=1&size=20&sort=BY_DATE_ADDED
 
-##Additional
+###Additional
 query, page, size and sort are optional (they have default value)
 
 ###Response-Body
