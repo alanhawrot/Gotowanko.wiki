@@ -2,4 +2,4 @@
 DELETE /recipes/{recipeId}/comments/{commentId}
 
 ### Additional:
-* User must be an owner of the recipe
+* User must be an author of the comment
