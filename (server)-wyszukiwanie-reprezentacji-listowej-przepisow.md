@@ -7,12 +7,6 @@ query, page, size and sort are optional (they have default value)
 ###Response-Body
 ```json
 {
-    "links": [
-        {
-            "page": "1",
-            "href": "http://localhost:8080/rest/recipes?query=jajecznica&page=1&size=20&sort=BY_DATE_ADDED"
-        }
-    ],
     "content": [
         {
             "id": 1,
