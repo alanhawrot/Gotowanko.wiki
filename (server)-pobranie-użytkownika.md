@@ -24,7 +24,8 @@ Cookie: JSESSION=...
             "id": 1,
             "content": "komentarz",
             "lastEdited": 1430840572431,
-            "recipeId": 1
+            "recipeId": 1,
+            "recipeTitle": "jajecznica"
         }
     ],
     "registrationDate": 1430776800000,
