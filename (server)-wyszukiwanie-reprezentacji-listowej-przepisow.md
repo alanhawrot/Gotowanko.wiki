@@ -11,6 +11,7 @@ query, page, size and sort are optional (they have default value)
         {
             "id": 1,
             "title": "jajecznica",
+            "userId": 1,
             "userEmail": "test@test.com",
             "userName": "kowalski",
             "numberOfLikes": 1,
