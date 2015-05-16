@@ -35,6 +35,8 @@ GET /recipes/{id}
   "comments": [
   {
     "id": 1,
+    "userId": 1,
+    "userName": "kowalski",
     "content": "some comment",
     "lastEdited": 1420066800000
   } ]
