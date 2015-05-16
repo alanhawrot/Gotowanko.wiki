@@ -12,6 +12,7 @@ GET /recipes/{id}
   "cookingTime": 360000,
   "photoUrl": "http://localhost:8080/images/recipe/noImage.png",
   "userName": "kowalski",
+  "userId": "1",
   "recipeSteps": [
     {
       "title": "Przygotowanie cebulki",
