@@ -29,6 +29,10 @@ Cookie: JSESSION=...
         }
     ],
     "registrationDate": 1430776800000,
-    "lastLogged": 1430840421135
+    "lastLogged": 1430840421135,
+    "recipeLikes": [
+       1,
+       2
+    ]
 }
 ```
