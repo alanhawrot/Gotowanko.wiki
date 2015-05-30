@@ -14,6 +14,7 @@
  * po identyfikatorze właściciela
  * względem oceny
 * [[pobieranie hierarchii składników|(server)-pobieranie-hierarchii-składników]]
+* [[pobieranie listy składników|(server)-pobieranie-listy-składników]]
 * [[pobieranie jednostek składników|(server)-pobieranie-jednostek-składników]]
 * [[dodawanie składników|(server)-dodawanie-składników]]
 * [[modyfikacja składników|(server)-modyfikacja-składników]]
